@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: spring-ai-agent
+
+  ai:
+    openai:
+      api-key: ${OPENAI_API_KEY}
+      chat:
+        model: gpt-5.4-nano
+
+app:
+  weather-api-key: ${WEATHER_API_KEY}
